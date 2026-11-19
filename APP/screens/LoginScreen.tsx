@@ -65,7 +65,7 @@ export function LoginScreen({ onLogin, onRegister }: {
         <View style={styles.loginMark}>
           <Text style={styles.loginMarkText}>TC</Text>
         </View>
-        <Text style={styles.loginTitle}>Therapy Cards</Text>
+        <Text style={styles.loginTitle}>App Cards</Text>
         <Text style={styles.loginSubtitle}>Acesse sua conta ou crie um perfil.</Text>
 
         <View style={styles.loginPanel}>

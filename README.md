@@ -1,4 +1,4 @@
-# Therapy Cards
+# App Cards
 
 Protótipo em React Native com Expo Go baseado nas telas do Figma e no escopo priorizado:
 

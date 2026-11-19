@@ -11,7 +11,7 @@ export function TopBar({ session, patient, onLogout }: {
   return (
     <View style={styles.topBar}>
       <View>
-        <Text style={styles.appTitle}>Therapy Portal</Text>
+        <Text style={styles.appTitle}>Portal Terapeuta</Text>
         <Text style={styles.appSubtitle}>
           {session.role === "admin"
             ? `Administrador: ${session.name}`
